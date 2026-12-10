@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meha Rahmouni | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#17131f;--gold:#c9a227;--bg:#f8f6f2;--text:#2a2533}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+h1,h2{font-family:'Playfair Display',Georgia,serif;line-height:1.2}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1000px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:2;background:#17131ff2;color:#fff}
+nav .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;padding-block:14px}
+nav b{color:var(--gold);letter-spacing:2px}
+nav div{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:.9rem}nav a:hover{color:var(--gold)}
+header{background:radial-gradient(circle at 80% 30%,#3a2d52,var(--dark) 65%);color:#fff;padding:70px 0 80px}
+header .wrap{display:flex;flex-wrap:wrap-reverse;align-items:center;justify-content:space-between;gap:40px}
+h1{font-size:clamp(2.4rem,6vw,4rem);margin:8px 0}
+header img{width:270px;height:340px;object-fit:cover;border-radius:140px 140px 20px 20px;border:2px solid var(--gold);padding:8px}
+.kicker{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:.75rem;font-weight:600;margin:0}
+.btn{display:inline-block;margin:16px 10px 0 0;padding:12px 26px;border:1px solid var(--gold);border-radius:40px}
+.btn.full{background:var(--gold);color:var(--dark);font-weight:600}
+section{padding:70px 0;scroll-margin-top:50px}section:nth-of-type(even){background:#fff}
+h2{font-size:2.1rem;margin:6px 0 28px}.lead{font-size:1.15rem;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#fff;border:1px solid #ece6da;border-top:3px solid var(--gold);border-radius:14px;padding:10px 24px;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 32px #17131f1a}
+ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}li{background:#f3efe4;padding:4px 14px;border-radius:20px;font-size:.9rem}
+.line{border-left:2px solid var(--gold);padding-left:28px}
+.line article{position:relative;margin-bottom:26px}.line h3,.line p{margin:0}
+.line article:before{content:'';position:absolute;left:-36px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--gold)}
+.line span{font-size:.85rem;color:#80768c}
+footer{background:var(--dark);color:#fff;text-align:center;padding:70px 20px}
+.js .reveal{opacity:0;transform:translateY(30px);transition:.7s}.js .reveal.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>MR</b><div><a href="#about">À propos</a><a href="#parcours">Parcours</a><a href="#skills">Compétences</a><a href="#projects">Projets</a><a href="#contact">Contact</a></div></div></nav>
+<header><div class="wrap"><div><p class="kicker">À la recherche d'un emploi · Tunisie</p><h1>Meha<br>Rahmouni</h1><p>[Ta spécialité]</p><a class="btn full" href="#projects">Voir mes projets</a><a class="btn" href="#contact">Me contacter</a></div><img src="photo.jpg" alt="Meha Rahmouni"></div></header>
+<section id="about" class="reveal"><div class="wrap"><p class="kicker">Profil</p><h2>À propos de moi</h2><p class="lead">[Présente-toi en 2 ou 3 phrases : tes études, ta spécialité et le poste que tu recherches.]</p></div></section>
+<section id="parcours" class="reveal"><div class="wrap"><p class="kicker">Parcours</p><h2>Formation et expérience</h2><div class="line"><article><span>[Années]</span><h3>[Diplôme]</h3><p>[Établissement]</p></article><article><span>[Date]</span><h3>[Poste ou stage]</h3><p>[Entreprise et missions]</p></article><article><span>[Année]</span><h3>Baccalauréat</h3><p>[Section et lycée]</p></article></div></div></section>
+<section id="skills" class="reveal"><div class="wrap"><p class="kicker">Savoir-faire</p><h2>Compétences</h2><div class="grid"><article class="card"><h3>Programmation</h3><ul><li>[Langage 1]</li><li>[Langage 2]</li><li>[Langage 3]</li></ul></article><article class="card"><h3>Outils</h3><ul><li>[Outil 1]</li><li>[Outil 2]</li></ul></article><article class="card"><h3>Qualités</h3><ul><li>[Qualité 1]</li><li>[Qualité 2]</li></ul></article></div></div></section>
+<section id="projects" class="reveal"><div class="wrap"><p class="kicker">Réalisations</p><h2>Projets</h2><div class="grid"><article class="card"><h3>[Projet 1]</h3><p>[Objectif, ton rôle et technologies]</p></article><article class="card"><h3>[Projet 2]</h3><p>[Objectif, ton rôle et technologies]</p></article><article class="card"><h3>[Projet 3]</h3><p>[Objectif, ton rôle et technologies]</p></article></div></div></section>
+<section id="more" class="reveal"><div class="wrap"><p class="kicker">En plus</p><h2>Certificats et langues</h2><div class="grid"><article class="card"><h3>Certificats</h3><p>[Nom, organisme et date]</p></article><article class="card"><h3>Langues</h3><p>[Langues et niveaux]</p></article><article class="card"><h3>Activités</h3><p>[Clubs et loisirs]</p></article></div></div></section>
+<footer id="contact"><p class="kicker">Contact</p><h2>Travaillons ensemble</h2><p>[Ton e-mail]</p><a class="btn full" href="https://github.com/rahmouni-meha05">Mon GitHub</a></footer>
+<script>
+if('IntersectionObserver' in window){document.documentElement.classList.add('js');
+const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')));
+document.querySelectorAll('.reveal').forEach(s=>o.observe(s));}
+</script>
+</body>
+</html>
